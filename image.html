@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Booking App</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-image: url(_image/93546969_presentation-wide.jpg
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 100vh;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Our Gallery</h1>
+        <div class="gallery">
+            <img src="_image/part2.webp" alt="Haircut Service">
+            <img src="_image/part3.png" alt="Manicure Service">
+            <img src="_image/Rise Luxyr Massage Spa-91.jpg" alt="Massage Service">
+            <img src="_image/part5.jpg" alt="Facial Service">
+            <img src="_image/part4.jpg" alt="Pedicure Service">
+            <img src="_image/93546969_presentation-wide.jpg" alt="Spa Service">
+        </div>
+    </div>
+</body>
+</html>
